@@ -1,0 +1,68 @@
+# Python从入门到精通Agent开发学习计划 - 项目依赖
+# 建议按阶段安装，而不是一次性安装所有依赖
+
+# ===== 基础工具 =====
+# 代码格式化
+black>=23.0.0
+# 代码检查
+pylint>=2.17.0
+flake8>=6.0.0
+# 类型检查
+mypy>=1.0.0
+
+# ===== 阶段二：进阶特性 =====
+# HTTP请求
+requests>=2.31.0
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+# 测试
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# ===== 阶段三：后端技术 =====
+# Web框架
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+flask>=2.3.0
+# 数据库ORM
+sqlalchemy>=2.0.0
+# Redis
+redis>=4.6.0
+# 异步任务队列
+celery>=5.3.0
+
+# ===== 阶段四：LLM基础 =====
+# OpenAI API
+openai>=1.0.0
+# Anthropic API
+anthropic>=0.7.0
+# 其他LLM库
+langchain-community>=0.0.10
+
+# ===== 阶段五：Agent框架 =====
+# LangChain核心
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-openai>=0.0.2
+langchain-anthropic>=0.1.0
+# LangGraph
+langgraph>=0.0.20
+# 向量数据库
+chromadb>=0.4.0
+# 其他工具
+python-dotenv>=1.0.0
+
+# ===== 阶段六-七：项目和部署 =====
+# 环境变量管理
+python-dotenv>=1.0.0
+# HTTP客户端
+httpx>=0.24.0
+# 数据验证
+pydantic>=2.0.0
+
+# ===== 开发工具 =====
+# Jupyter notebook（可选，用于实验）
+jupyter>=1.0.0
+ipython>=8.12.0
+
