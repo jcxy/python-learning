@@ -1,0 +1,29 @@
+# Web框架
+fastapi==0.104.1
+uvicorn[standard]==0.23.2
+
+# 数据库
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+
+# 缓存
+redis==5.0.1
+
+# 安全
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# 数据验证
+pydantic==2.5.0
+pydantic-settings==2.1.0
+email-validator==2.1.0.post1
+
+# 工具
+python-multipart==0.0.6
+python-dotenv==1.0.0
+
+# 开发工具
+black==23.11.0
+isort==5.12.0
+flake8==6.1.0
+pytest==7.4.3

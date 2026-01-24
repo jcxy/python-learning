@@ -309,7 +309,7 @@ def demo_time_series():
 
     # 滚动窗口
     print("\n3天滚动平均:")
-    print(df_ts rolling(window=3).mean())
+    print(df_ts.rolling(window=3).mean())
 
 
 # ============================================================
