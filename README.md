@@ -17,6 +17,7 @@ python-learning/
 ├── stage1-basics/          # 阶段一：Python基础入门
 ├── stage2-advanced/        # 阶段二：Python进阶特性
 ├── stage3-backend/         # 阶段三：面向Agent开发的基础技术
+├── stage3.5-ml-fundamentals/# 阶段3.5：AI/ML基础概念
 ├── stage4-llm/             # 阶段四：LLM和AI基础
 ├── stage5-agent-frameworks/# 阶段五：Agent开发框架
 ├── stage6-projects/        # 阶段六：Agent项目实战
@@ -35,6 +36,10 @@ python-learning/
 
 ### 阶段三：面向Agent开发的基础技术 (3-4周)
 掌握Agent开发所需的核心技术（API开发、异步编程、数据库等）
+
+### 阶段3.5：AI/ML基础概念 (2-3周)
+理解机器学习、深度学习、NLP的核心概念，为学习LLM打下基础
+> **新增阶段**：专为希望理解AI原理的开发者设计，概念优先，不深入数学
 
 ### 阶段四：LLM和AI基础 (2-3周)
 理解LLM原理和API使用
@@ -86,9 +91,10 @@ pip install -r requirements.txt
 
 ## 时间估算
 
-- **总计**：约19-26周（4.5-6个月）
+- **总计**：约21-29周（5-7个月）
 - 假设每周投入10-15小时
 - 可根据个人进度调整
+- **注**：阶段3.5为可选，如时间紧张可跳过（直接进入阶段4）
 
 ## 资源链接
 
@@ -100,6 +106,7 @@ pip install -r requirements.txt
 
 - [ ] 阶段一完成：能够独立编写Python脚本
 - [ ] 阶段三完成：能够开发Web API服务
+- [ ] **阶段3.5完成**：能够理解ML、神经网络、NLP核心概念
 - [ ] 阶段四完成：能够使用LLM API开发应用
 - [ ] 阶段五完成：能够使用LangChain开发Agent
 - [ ] 阶段六完成：能够独立完成Agent项目
